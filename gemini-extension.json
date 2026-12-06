@@ -1,0 +1,12 @@
+{
+  "name": "ip-api-io",
+  "version": "1.0.0",
+  "description": "IP geolocation, network context and email/domain lookup tools through IP-API.io's hosted MCP service.",
+  "mcpServers": {
+    "ip-api-io": {
+      "httpUrl": "https://ip-api.io/mcp",
+      "timeout": 30000
+    }
+  },
+  "contextFileName": "GEMINI.md"
+}

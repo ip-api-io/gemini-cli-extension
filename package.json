@@ -1,0 +1,10 @@
+{
+  "name": "ip-api-io-gemini-extension-check",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Public MCP connectivity check for the IP-API.io Gemini CLI extension",
+  "engines": { "node": ">=22" },
+  "scripts": { "check": "node scripts/check.mjs" },
+  "devDependencies": { "@modelcontextprotocol/client": "2.4.0" }
+}
